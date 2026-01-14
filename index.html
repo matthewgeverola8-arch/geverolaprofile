@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reuben Matthew Geverola | Student Profile</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Card */
+.profile-card {
+    width: 380px;
+    background: rgba(20, 20, 20, 0.9);
+    border-radius: 20px;
+    padding: 35px 25px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+    transition: transform 0.3s ease;
+}
+
+.profile-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Profile Image */
+.profile-img {
+    width: 135px;
+    height: 135px;
+    border-radius: 50%;
+    border: 4px solid #00eaff;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+/* Name & Role */
+.profile-name {
+    font-size: 26px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.profile-role {
+    font-size: 14px;
+    color: #00eaff;
+    letter-spacing: 2px;
+    margin: 5px 0 20px;
+    text-transform: uppercase;
+}
+
+/* Info */
+.info-group {
+    margin-bottom: 15px;
+}
+
+.info-label {
+    font-size: 12px;
+    color: #aaaaaa;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.info-value {
+    font-size: 15px;
+    color: #ffffff;
+    margin-top: 5px;
+}
+
+/* About */
+.about-text {
+    font-size: 14px;
+    color: #dddddd;
+    line-height: 1.7;
+    margin-top: 10px;
+}
+
+/* Social */
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.social-btn {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 2px solid #00eaff;
+    color: #00eaff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    text-decoration: none; /* Added to remove underline */
+}
+
+.social-btn:hover {
+    background: #00eaff;
+    color: #000;
+}
+</style>
+</head>
+
+<body>
+
+<div class="profile-card">
+    <img src="https://scontent.fceb2-2.fna.fbcdn.net/v/t39.30808-1/557514365_1801237790761389_3286366444331927009_n.jpg?stp=cp6_dst-jpg_s200x200_tt6&_nc_cat=107&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeFotbMMhrCyKVI-i7ICzHy1SPSgK9szNClI9KAr2zM0KVDEOeQ9QnNuke50I7GWU7DP3aszAyLO9ex9L106D3N2&_nc_ohc=REHS4tK-pREQ7kNvwFyyPz5&_nc_oc=AdlMn-wVJ6QIIX0F67LEZSlxtXEldaBN3I3k7e3XHvyJmiqcn2ZQPKD3EsS_IuupYH8&_nc_zt=24&_nc_ht=scontent.fceb2-2.fna&_nc_gid=65aV8Oyf_XqCN1E-zs9dZQ&oh=00_AfoTkUyChqtIbu2WtdyP6BcnWebLC5m8dONKfEPjQFijNg&oe=696D04F4"
+         alt="Reuben Matthew Geverola" class="profile-img">
+
+    <div class="profile-name">Reuben Matthew Geverola</div>
+    <div class="profile-role">BSIT Student</div>
+
+    <div class="info-group">
+        <div class="info-label">Course</div>
+        <div class="info-value">BS Information Technology</div>
+    </div>
+
+    <div class="info-group">
+        <div class="info-label">School</div>
+        <div class="info-value">ACLC College of Mandaue</div>
+    </div>
+
+    <div class="info-group">
+        <div class="info-label">Email</div>
+        <div class="info-value">reubenmathhewgeverola@email.com</div>
+    </div>
+
+    <div class="info-group">
+        <div class="info-label">About Me</div>
+        <div class="about-text">
+            I am a 3rd year BS Information Technology student at ACLC College of Mandaue.
+            I am passionate about Network Engineering, particularly Cisco technologies,
+            and I am continuously improving my skills in Web Development using HTML, CSS,
+            PHP, and basic backend concepts. I aim to become a skilled IT professional
+            capable of building reliable networks and functional web applications.
+        </div>
+    </div>
+
+    <div class="social-links">
+        <a href="#" class="social-btn" title="Facebook">F</a>
+        <a href="mailto:reubenmatthewgeverola@email.com" class="social-btn" title="Email">@</a>
+        <a href="#" class="social-btn" title="GitHub">GH</a>
+    </div>
+</div>
+
+</body>
+</html>
